@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 661 108">
+  <title>ShoiLyaung</title>
+  <defs>
+    <g id="letters" transform="translate(18 4) skewX(-9)" fill-rule="evenodd">
+      <path d="M13 0H61V18H22L19 21V38L22 41H50L62 53V87L49 100H0V82H40L43 79V62L40 59H12L0 47V13Z"/>
+      <path transform="translate(69)" d="M0 0H20V40H43V0H63V100H43V59H20V100H0Z"/>
+      <path transform="translate(140)" d="M13 0H51L64 13V87L51 100H13L0 87V13ZM23 18L20 21V79L23 82H41L44 79V21L41 18Z"/>
+      <path transform="translate(212)" d="M0 0H20V100H0Z"/>
+      <path transform="translate(240)" d="M0 0H20V81H56V100H0Z"/>
+      <path transform="translate(277)" d="M0 0H22L35 39L49 0H70L45 60V100H25V60Z"/>
+      <path transform="translate(338)" d="M22 0H50L72 100H51L47 80H24L20 100H0ZM27 62H44L36 18Z"/>
+      <path transform="translate(413)" d="M0 0H20V79L23 82H41L44 79V0H64V87L51 100H13L0 87Z"/>
+      <path transform="translate(485)" d="M0 0H20L47 58V0H66V100H46L19 42V100H0Z"/>
+      <path transform="translate(559)" d="M13 0H63V18H23L20 21V79L23 82H44V61H32V44H64V100H13L0 87V13Z"/>
+    </g>
+    <clipPath id="slices"><path d="M0 17H244V22H0ZM290 57H660V60H290ZM0 87H150V94H0ZM480 92H655V99H480Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#slices)">
+    <use xlink:href="#letters" fill="#51dcff" x="-4"/>
+    <use xlink:href="#letters" fill="#ff3046" x="4"/>
+  </g>
+  <use xlink:href="#letters" fill="#f4f6fc"/>
+  <path fill="#ff3945" d="M636 83H657L654 104H633Z"/>
+</svg>

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b12">
+  <meta name="description" content="ShoiLyaung — Embodied AI research at PINE Lab and A*STAR ARTC. Projects in vision–language–action models, robotic agents and computer graphics.">
+  <title>ShoiLyaung · Embodied AI</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="preload" as="image" href="./assets/rei.webp" fetchpriority="high">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M3 12h17m-7-7 7 7-7 7"/>
+    </symbol>
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.668 22.605c.58.11.793-.25.793-.56l-.015-2.17c-3.225.7-3.906-1.555-3.906-1.555-.527-1.34-1.288-1.696-1.288-1.696-1.054-.72.08-.706.08-.706 1.165.081 1.779 1.196 1.779 1.196 1.035 1.775 2.718 1.262 3.38.965.105-.75.405-1.262.736-1.552-2.574-.29-5.28-1.286-5.28-5.733 0-1.267.45-2.302 1.193-3.114-.12-.294-.517-1.473.114-3.071 0 0 .974-.313 3.19 1.19a11.15 11.15 0 0 1 5.81 0c2.214-1.503 3.184-1.19 3.184-1.19.633 1.598.235 2.777.116 3.07.743.813 1.193 1.848 1.193 3.115 0 4.458-2.714 5.439-5.296 5.725.416.358.786 1.065.786 2.147l-.014 3.376c0 .312.208.676.798.562A11.6 11.6 0 0 0 12 .7Z"/>
+    </symbol>
+  </svg>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="ShoiLyaung">
+      <img src="./assets/mark.svg" width="47" height="33" alt="">
+      ShoiLyaung
+    </a>
+    <nav id="nav" aria-label="Main navigation" data-label="主导航">
+      <a href="#home" aria-current="location" data-zh="首页">Home</a>
+      <a href="#projects" data-zh="项目">Projects</a>
+      <a href="#about" data-zh="关于我">About</a>
+    </nav>
+    <div class="utilities">
+      <button class="sound" type="button" aria-pressed="false" aria-label="Ambient sound" data-label="环境音">
+        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="sound-text">SOUND <span id="sound-status">OFF</span></span>
+      </button>
+      <button class="language" type="button" aria-label="切换到中文" lang="zh-CN">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+          <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/>
+        </svg>
+        <span>中文</span>
+      </button>
+      <button class="menu" type="button" aria-label="Menu" data-label="菜单" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Home" data-label="首页">
+      <div class="landscape" aria-hidden="true">
+        <img class="scene" src="./assets/rei.webp" width="1672" height="941" alt="" fetchpriority="high">
+      </div>
+
+      <div class="intro">
+        <p class="hello mono" lang="en">
+          <span class="slashes" aria-hidden="true"></span>
+          <span class="glitch" data-text="HELLO, I'M">HELLO, I'M</span>
+        </p>
+        <h1><img src="./assets/wordmark.svg" width="661" height="108" alt="ShoiLyaung"></h1>
+        <p class="role" lang="en">Embodied AI Researcher <span>/</span> Developer</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">
+            <span data-zh="查看项目">Projects</span>
+            <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+          <div class="profiles">
+            <a href="https://github.com/ShoiLyaung" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg class="icon" aria-hidden="true"><use href="#github"/></svg>
+            </a>
+            <a href="https://space.bilibili.com/25048194" target="_blank" rel="noopener noreferrer" aria-label="Bilibili" data-label="哔哩哔哩">
+              <img src="./assets/bilibili.svg" width="24" height="24" alt="">
+            </a>
+            <a href="https://www.xiaohongshu.com/user/profile/5ca6aff8000000001701919e" target="_blank" rel="noopener noreferrer" aria-label="Xiaohongshu" data-label="小红书">
+              <img class="rednote" src="./assets/xiaohongshu.svg" width="36" height="36" alt="">
+            </a>
+            <a href="https://x.com/ntqfkqlJBxQk5bq" target="_blank" rel="noopener noreferrer" aria-label="X">
+              <img class="x-logo" src="./assets/x.svg" width="21" height="21" alt="">
+            </a>
+            <a href="mailto:E250100@e.ntu.edu.sg" aria-label="E250100@e.ntu.edu.sg">
+              <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                <rect x="1.75" y="4.5" width="20.5" height="15" rx="1.75"/>
+                <path d="m2.5 6 9.5 7L21.5 6"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-base">
+        <a class="scroll mono" href="#projects" aria-label="Scroll to projects" data-label="向下浏览项目">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m5 5 7 7 7-7m-14 7 7 7 7-7"/></svg>
+          <span>SCROLL DOWN</span>
+        </a>
+        <figure class="rei-quote" lang="ja">
+          <blockquote cite="https://www.oricon.co.jp/special/1372/">あなたは死なないわ。私が守るもの。</blockquote>
+          <figcaption>綾波レイ</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects" aria-labelledby="projects-heading">
+      <div class="section-row">
+        <div>
+          <p class="kicker mono" aria-hidden="true"><span class="slashes"></span>01</p>
+          <h2 id="projects-heading" data-zh="项目">Projects</h2>
+        </div>
+        <a class="text-link" href="https://github.com/ShoiLyaung?tab=repositories" target="_blank" rel="noopener noreferrer">
+          <span data-zh="全部仓库">All repositories</span>
+          <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+        </a>
+      </div>
+      <div class="work-list">
+        <a class="work" href="https://github.com/ShoiLyaung/therblig-vla" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/therblig.svg" loading="lazy" width="184" height="100" alt="">
+          <div>
+            <h3>Therblig VLA</h3>
+            <p data-zh="以动素为基本单元设计 VLA，模型参数中是否也存在相应的分工？">If we design a VLA around therbligs, will its weights reflect the same structure?</p>
+          </div>
+          <span class="stack mono">Python <i>/</i> Robotics</span>
+          <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+        </a>
+        <a class="work" href="https://github.com/ShoiLyaung/policy-harness" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/harness.svg" loading="lazy" width="184" height="100" alt="">
+          <div>
+            <h3>Policy Harness</h3>
+            <p data-zh="由一个智能体统筹机器人的推理与行动，S2 与 S1 应以何为界？">Where should a robotic agent draw the line between S2 reasoning and S1 control?</p>
+          </div>
+          <span class="stack mono">Python <i>/</i> Agents</span>
+          <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+        </a>
+        <a class="work" href="https://github.com/ShoiLyaung/RenderMyCanvas" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/render.svg" loading="lazy" width="184" height="100" alt="">
+          <div>
+            <h3>RenderMyCanvas</h3>
+            <p data-zh="用光线追踪复现光的路径，用超分辨率重建采样之间的细节。">Ray tracing follows the light, and super-resolution infers what lies between samples.</p>
+          </div>
+          <span class="stack mono">C++ <i>/</i> Vulkan</span>
+          <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <figure>
+        <img src="./assets/red-sea.webp" width="1672" height="941" alt="" loading="lazy">
+        <figcaption class="mono"><span>RED SEA</span><span aria-hidden="true">十</span></figcaption>
+      </figure>
+      <div class="story">
+        <p class="kicker mono" aria-hidden="true"><span class="slashes"></span>02</p>
+        <h2 id="about-heading" data-zh="关于我">About Me</h2>
+        <p data-zh="我在新加坡南洋理工大学攻读计算机控制与自动化硕士学位，现于 PINE Lab 和 A*STAR ARTC 从事具身智能研究。">I’m an MSc student in Computer Control &amp; Automation at NTU Singapore. I study embodied AI at PINE Lab and A*STAR ARTC.</p>
+        <p data-zh="我研究语言如何获得身体，也常想，意识脱离肉身之后，是否还属于自己。">I work on giving language a body. I wonder what it would mean for a mind to leave one.</p>
+        <p class="afterlife"><span data-zh="倘若意识在主机深处醒来，">If consciousness wakes up on someone&nbsp;else’s&nbsp;mainframe, </span><span data-zh="谁拥有我的来世？">whose afterlife is it?</span></p>
+      </div>
+    </section>
+
+    <figure class="section epilogue">
+      <blockquote cite="https://www.biblegateway.com/passage/?search=John+1%3A14&amp;version=KJV,CUVS">
+        <span data-zh="道成了肉身，">And the Word was made flesh,</span>
+        <span data-zh="住在我们中间。">and dwelt among us.</span>
+      </blockquote>
+      <figcaption>
+        <cite data-zh="《约翰福音》1:14">John 1:14</cite>
+      </figcaption>
+    </figure>
+  </main>
+  <footer class="mono">
+    <span>© 2026 ShoiLyaung</span>
+    <a href="#home" class="scroll" aria-label="Back to top" data-label="回到顶部">
+      BACK TO TOP <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg>
+    </a>
+  </footer>
+</body>
+</html>
