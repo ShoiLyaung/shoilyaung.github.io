@@ -1,0 +1,4 @@
+*.safetensors
+*.onnx
+*.pt
+*.pth
